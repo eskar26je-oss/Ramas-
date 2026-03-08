@@ -62,9 +62,16 @@ class Cliente : Persona{
 		cout<<"Fecha Nacimiento:"<<fecha_nacimiento<<endl;
 	}
 	
-		void agregar()
+		void crear()
 	{
 		cout << "Se agrego cliente "<<endl; 
 	
+	}
+	void actualizar(){
+		cout<<"Se actualizo al cliente"<<endl;
+	}
+	void borrar(){
+		cout<<"Se borro al cliente"<<endl;
+		
 	}
 };
